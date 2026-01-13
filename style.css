@@ -1,0 +1,108 @@
+body {
+    text-align: center;
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+#welcome {
+   position: absolute;
+   display: grid;
+   top: 50%;
+   left: 50%;
+   transform: translate(-50%, -50%);
+   /* display: none; */
+}
+
+/* #canvas {
+    display: none;
+} */
+
+#username {
+    width: 320px;
+    height: 40px;
+    background-color: rgb(223, 109, 15);
+    border: none;
+    border-radius: 5px;
+    margin-top: 20px;
+}
+
+#username::placeholder {
+    color: white;
+    font-size: 20px;
+}
+
+#level {
+     width: 320px;
+    height: 40px;
+    background-color: rgb(223, 109, 15);
+    border: none;
+    border-radius: 5px;
+    margin-top: 20px;
+    color: white;
+    font-size: 20px;
+}
+
+#level:disabled {
+    color: white;
+    font-size: 20px;
+}
+
+#buttonPlay {
+    width: 140px;
+    height: 35px;
+    background-color: rgb(17, 17, 17);
+    color: white;
+    text-align: center;
+    font-size: 20px;
+    font-weight: 700;
+    border-radius: 5px;
+}
+
+#buttonIntruction {
+    width: 140px;
+    height: 35px;
+    background-color: rgb(17, 17, 17);
+    color: white;
+    text-align: center;
+    font-size: 20px;
+    font-weight: 700;
+    border-radius: 5px;
+    margin-left: 30px;
+}
+
+#modalIntruction {
+    width: 1000px;
+    height: 800px;
+    background-color: rgba(0, 0, 0, .8);
+    position: fixed;
+    text-align: left;
+    top: 100px;
+    left: 450px;
+}
+
+#modalIntruction li{
+    margin-top: 20px;
+}
+
+#gameoverSection {
+    width: 1000px;
+    height: 600px;
+    background-color: rgb(66, 66, 66);
+    margin: 0 auto;
+}
+#leaderboardSection {
+    width: 1000px;
+    height: 600px;
+    background-color: rgb(66, 66, 66);
+    margin: 0 auto;
+}
+
+#leaderboardSection img {
+    width: 50px;
+    height: 50px;
+}
+#leaderboardSection table {
+    text-align: center;
+    margin: 0 auto;
+    width: 600px;
+}

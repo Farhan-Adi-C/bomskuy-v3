@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div id="welcome">
+        <img src="./images/logo.png" alt="">
+        <input type="text" id="username" placeholder="input username">
+        <select name="level" id="level">
+            <option disabled selected value=" ">Select Level</option>
+            <option value="easy">easy</option>
+            <option value="medium">medium</option>
+            <option value="hard">hard</option>
+        </select>
+        <div style="display: flex; margin-top: 15px;">
+            <button id="buttonPlay">Play</button>
+            <button id="buttonIntruction">Intruction</button>
+        </div>
+    </div>
+    <div id="modalIntruction">
+        <div id="closeButton" style="text-align: center;  background-color: red; width: 50px; height: 50px; position: absolute; right: 0; font-size: 30px; font-weight: 700; margin-right: 10px; margin-top: 10px; border-radius: 5px;">X</div>
+        <h1 style="text-align: left; font-size: 55px; margin-left: 50px;">How to Play Game</h1>
+        <ol style="margin: 0 auto; margin-left: 20px; font-size: 30px;">
+            <li>Input Username</li>
+            <li>Put the bomb</li>
+            <li>Blow up as many walls as possible</li>
+            <li>blow up enemies</li>
+            <li>enjoy</li>
+        </ol>
+    </div>
+
+    <div id="gameoverSection" style="margin: 0 auto; top: 0; position: absolute; left: 0; right: 0;" >
+        <h1 style="text-align: center; position: relative; margin-top: 100px; font-size: 70px;">Game Over</h1>
+        <h3>Good Job <span id="usernameSpan"></span> your time <span id="timeSpan"></span> with results:</h3>
+        <div style="display: flex; justify-content: center; align-items: center;">
+            <img src="./images/wall_crack.png" alt="">
+            <span id="wallCrackSpan" style="font-size: 30px; margin-left: 20px; margin-right: 20px;"> = 3</span>
+            <img src="./images/tnt.png" alt="">
+            <span id="tntSpan" style="font-size: 30px; margin-left: 20px; margin-right: 20px;"> = 3</span>
+            <img src="./images/ice.png" alt="">
+            <span id="iceSpan" style="font-size: 30px; margin-left: 20px; margin-right: 20px;"> = 3</span>
+        </div>
+        <div style="display: flex; justify-content: center; color: white; margin-top: 30px;">
+            <button id="saveScoreButton" style="width: 150px; height: 40px; background-color:rgb(223, 109, 15); font-size: 20px; color: white; border-radius: 5px; margin-right: 20px; ">Save Score</button>
+            <button id="leaderboardButton" style="width: 150px; height: 40px; background-color:rgb(12, 102, 236); font-size: 20px; color: white; border-radius: 5px; ">Leaderboard</button>
+        </div>
+
+    </div>
+
+    <div id="leaderboardSection" style="margin: 0 auto; top: 0; position: absolute; left: 0; right: 0;" >
+        <h1 style="text-align: center; position: relative; margin-top: 100px; font-size: 70px;">Leaderboard</h1>
+       <table id="table" style="font-size: 20px;">
+        <tr>
+            <td >Player Name</td>
+            <td>Time</td>
+            <td><img src="./images/wall_crack.png" alt=""></td>
+            <td><img src="./images/tnt.png" alt=""></td>
+            <td><img src="./images/ice.png" alt=""></td>
+        </tr>
+
+       </table>
+
+        <div style="display: flex; justify-content: center; color: white; margin-top: 30px;">
+            <button id="playagainButton" style="width: 150px; height: 40px; background-color:rgb(223, 109, 15); font-size: 20px; color: white; border-radius: 5px; margin-right: 20px; ">Play Again</button>
+            <button id="resetButton" style="width: 150px; height: 40px; background-color:rgb(12, 102, 236); font-size: 20px; color: white; border-radius: 5px; ">Reset</button>
+        </div>
+    </div>
+    <canvas id="canvas"></canvas>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
